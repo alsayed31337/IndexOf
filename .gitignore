@@ -1,0 +1,6 @@
+*.comment.py
+
+/Downloads/*
+/research/*
+
+!/Downloads/.gitkeep
